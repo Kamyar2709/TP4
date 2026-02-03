@@ -4,18 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="8ae9fea1-b8db-4476-989c-0f15970a073c" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Exercice 3.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Exercice 4.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Exercice 5.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Exercice 6.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Exercice 7.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Exercice 8.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Exercise 2.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Exercice 1.py" beforeDir="false" afterPath="$PROJECT_DIR$/Exercice 1.py" afterDir="false" />
-    </list>
+    <list default="true" id="8ae9fea1-b8db-4476-989c-0f15970a073c" name="Changes" comment="COmmit" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -54,20 +43,20 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Python.Exercice 1.executor": "Run",
-    "Python.Exercice 3.executor": "Run",
-    "Python.Exercice 4.executor": "Run",
-    "Python.Exercice 5.executor": "Run",
-    "Python.Exercice 6.executor": "Run",
-    "Python.Exercice 7.executor": "Run",
-    "Python.Exercice 8.executor": "Run",
-    "Python.Exercise 2.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "master"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Python.Exercice 1.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Exercice 3.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Exercice 4.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Exercice 5.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Exercice 6.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Exercice 7.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Exercice 8.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Exercise 2.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager">
     <configuration name="Exercice 7" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="TP4" />
@@ -113,6 +102,19 @@
       <option name="presentableId" value="Default" />
       <updated>1762204124320</updated>
     </task>
+    <task id="LOCAL-00001" summary="COmmit">
+      <option name="closed" value="true" />
+      <created>1769096733489</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1769096733489</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="COmmit" />
+    <option name="LAST_COMMIT_MESSAGE" value="COmmit" />
   </component>
 </project>

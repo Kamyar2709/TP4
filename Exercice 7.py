@@ -92,7 +92,7 @@ class SacADos:
     def __init__(self, nom, quantite):
         self.liste_item = []
         self.nom = ""
-        self.quantite =
+        self.quantite = int
 
     def ajouter_item(self):
         self.Item = ""
